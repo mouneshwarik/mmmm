@@ -1,0 +1,1490 @@
+CAUVERY COLLEGE FOR WOMEN (AUTONOMOUS), TRICHY-18
+ DEPARTMENT OF INFORMATION TECHNOLOGY
+ QUESTION BANK
+ Batch 2022 - 2025
+ PROGRAMME : B.Sc Information Technology
+ SEMESTER
+ : IV
+ COURSE TITLE : PROGRAMMING IN JAVA
+ COURSE CODE : 22UIT4CC5
+ ==========================================================================
+ SECTION-A
+ CHOOSE THE BEST ANSWER
+ UNIT – I
+ 1. OOPs decompose a problem into a number of entities called __________.
+ [A] Objects
+ [C] Methods of functions
+ Ans: [A] Objects
+ [B] Functions  
+[D] Attributes.
+ 2. Wrapping up data and methods into a single unit is known as _______________.
+ [A] Abstraction
+ [B] Encapsulation
+ [C] Polymorphism
+ Ans: [B] Encapsulation
+ [D] Classes
+ 3. The insulation of the data from direct access by the program is called as __________.
+ [A] Data hiding
+ [B] Encapsulation
+ [C] Polymorphism
+ Ans: [A] Data hiding
+ [D] Abstraction
+ 4. The object of one class acquires the properties of object of another class is called          
+     as   _________. 
+[A] Inheritance 
+[C] Polymorphism 
+          Ans: [A] Inheritance
+ 5. Which of the following takes more than one forms? 
+[A] Inheritance
+ [C] Polymorphism
+ [B] Encapsulation
+ [D] Abstraction
+ [B] Encapsulation
+ [D] Abstraction
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ Ans: [C] Polymorphism
+6. _________refers to the linking of a procedure call to the code to be executed in response to the call. 
+(K1, CO1)
+ [A] Inheritance
+ [C] Abstraction 
+ Ans: [B] Dynamic binding 
+[B] Dynamic binding
+ [D] Encapsulation
+ 7. Which of the following is the Java disassembler which converts a compiled Java program into a source 
+code?
+ (K1, CO1)
+ [A] javac
+ [C] jdb
+ Ans: [D] javap
+ [B] java
+ [D] javap
+ 8. _________ refers to fixed values that do not change during the execution of a program. 
+[A] Constant
+ [C] Extern
+ Ans: [A] Constant
+ [B] Go to
+ [D] Go
+ 9.-------------- are symbols used to divide and arrange groups of code. 
+[A] Operators
+ [C] Separators
+ Ans: [C] Separators
+ [B] Literals                         
+[D] Identifiers
+ 10. Synchronization statements are used for handling the issues with ___________.
+ [A] Iteration
+ [C] Guarding
+ Ans: [C] Guarding
+ 11. JDK refers to___________. 
+[A] Java Development Kit
+ [C] Java Defined Kit
+ Ans: [A] Java Development Kit
+ [B] Multithreading
+ [D] Selection
+ [B] Java Demo Kit
+ [D] None of the above
+ 12. Which component is responsible for converting byte code into machine specific code? 
+[A] JVM
+ [C] JIT
+ Ans: [A] JVM
+ 13. “WELL DONE” is referred to as___________.
+ [A] Single character constant
+ [C] Variables 
+ Ans: [B] String Constant
+ [B] JDK
+ [D] JRE
+ [B] String Constant                  
+[D] Data types 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+(K1, CO1)
+ 14. Floating data type supports a special value known as ___________. 
+ [A] float     
+   [B] NaN (Not-a-Number)
+ [C] double     
+Ans: [B] NaN (Not-a-Number)
+   [D] long
+ 15. Which of the following automatic type conversion will be possible? 
+[A] Short to int
+ [C] int to long 
+Ans: [B] byte to int
+ UNIT II
+ 16. Arithmetic operators are used to perform __________. 
+[A] Addition or unary plus
+ [C] Multiplication
+ Ans: [D] All the above
+ 17. Evaluate the value of the expression 6-2+10%4+7
+ [A] 14
+ [C] 13
+ Ans: [C] 13
+ [B] byte to int
+ [D] long to int
+ [B] Subtraction
+ [D] All the above
+ [B] 12
+ [D] 10
+ 18. Which of the following operators has the highest precedence in Java? 
+[A] +
+ [C] ++
+ Ans: [C] ++
+ 19. int x=5; int y = 2; int result = x%y; Find the output.
+ [A] 2
+ [C] 1
+ Ans: [C] 1  
+[B] /
+ [D] &&
+ [B] 2.5
+ [D] 0
+ 20. Which of the following operators is used to perform bitwise AND in Java? 
+[A] &
+ [C] |
+ Ans: [A] &
+ 21. What types of logical operators are supported by Java? 
+[A] &&, = =,!
+ [C] && ,<, !
+ Ans: [B] &&, ||, !
+ [B] &&                 
+[D] ^
+ [B] &&, ||, !
+ [D] All the above
+ (K1, CO1)
+ (K1, CO1)
+ (K2, CO2)
+ (K1, CO1)
+ (K2, CO1)
+ (K1, CO1)
+ (K1, CO1)
+22. int x=0,y=0,z=0;
+ (K2, CO2)
+ x = (++x + y--)* z++; What will be the value of ‘x’ after execution? 
+[A] -2
+ [B]-1
+ [C] 0
+ Ans: [C] 0
+ [D] 1
+ 23. Decrement operator (--) decreases the value of variable by__________. 
+[A] 1
+ [B] 2
+ [C] 3
+ Ans: [A] 1
+ 24. Which of the following is not a bitwise operator?
+ [A] &
+ [C] >>>
+ Ans: [D] <=
+ 25. Which of the following is not a decision-making statement?
+ [A] if statement
+ [C] do-while 
+[D] 4
+ [B] <<
+ [D]<=
+ [B] switch 
+(K2, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ [D] Conditional operators
+ Ans: [C] do-while                  
+26. Which of the following is used with the switch statement?
+ [A] do
+ [C] exit
+ Ans: [B] break
+ 27. Which operator is a combination of  ? and :  ?
+ [A] conditional operator
+ [C] relational operator 
+Ans: [A]conditional operator
+ 28. Which loop will execute at least once even the test condition is false?
+ [A] while
+ [C] for 
+Ans: [B] do while
+ 29. Find the output of the following code snippet. 
+int i = 0;
+ for(i = 0 ; i < 5; i++) {
+ }
+ System.out.println(i);
+ (K1, CO1)
+ [B] break
+ [D] continue
+ [B] logical operator
+ [D] arithmetic operator
+ [B] do while
+ [D] None of the above
+ (K1, CO1)
+ (K1, CO1)
+ (K2, CO2)
+[B] 0
+ [A] 5
+ [C] 4
+ Ans: [A] 5
+ 30. What is the purpose of the continue statement in a loop?
+ [A] exit the loop immediately
+ [C] skip the current iteration and move to the next iteration
+ Ans: [C] skip the current iteration and move to the next iteration         
+     UNIT III
+ [D] compilation error 
+(K2, CO1)
+ [B] terminate the program
+ [D] execute a specific block of code
+ 31. Which of the following is NOT a valid way to create an object in Java?
+ [A] MyClass obj = new MyClass();
+ (K2, CO2)
+ [B] obj = new MyClass();        
+[C] new obj = MyClass();
+ Ans: [C] new obj = MyClass();
+ 32. The keyword “this” is used to ______________.
+ [A] access static members of the class
+ [C] refer to the current instance of the class
+ Ans: [C] refer to the current instance of the class
+ 33. Creating an object from a class is also called___________. 
+ [A] Initializing
+ [C] Interfacing
+ Ans: [B] Instantiating
+ 34. The keyword used to create a new object in Java is_________. 
+[A] class
+ [C] new
+ Ans: [C] new
+ [D] MyClass obj = new();
+ (K1, CO1)
+ [B] create a new instances of a class        
+[D] define constructors 
+[B] Instantiating
+ [D] None of the above
+ [B] java
+ [D] Create
+ 35. Which of these keywords can be used to declare inheritance of a class?
+ [A] super
+ [C] extends 
+Ans: [C] extends
+ 36. Class name and method name is similar in ___________. 
+[A] Method overloading
+ [C] Class
+ Ans: [B] Constructor
+ [B] static
+ [D] final
+ [B] Constructor
+ [D] Object
+ 37. Methods have the same name but different parameters are known as ___________. 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+[A] Method Overloading
+ [C] Constructor
+ Ans: [A] Method overloading
+ [B] Method Overriding
+ [D] Abstract method
+ 38. Which keyword is used to prevent a class from being inherited by other classes? 
+[A] inherit
+ [B] sealed
+ [C] prevent
+ Ans: [D] final
+ [D] final
+ (K1, CO1)
+ 39. __________ access modifier allows a class member to be accessible within the same package and by 
+subclasses, even if they are in different packages?
+ (K1, CO1)
+ [A] protected
+ [C] private
+ Ans: [A] protected     
+40. In Java, the subscript starts with the value ____________.
+ [A] -1 
+ [C] 0
+ Ans: [C] 0
+ 41. Arrayname=new type[size]; is the syntax of _____________. 
+ [A] Declaration of variable
+ [C] Initialization of variable 
+Ans: [B] Creation of variable
+ 42. What will be the output? 
+String str1 = “abcde”;
+ System.out.println(str1.substring(1,3));
+ [A] bc
+ [C] cd
+ Ans: [A] bc   
+43. We can determine the length of an array using ________.
+ [A] sizeof(array)
+ [C] array.length
+ Ans:[C] array.length
+ 44. ___________ defines only abstract methods and final fields.
+ [A] Interface
+ [C] Classes
+ Ans: [A] Interface    
+[B] public
+ [D] All the above
+ [B] 1
+ [D] None of these
+ [B] Creation of variable
+ [D] None of these
+ [B] abc
+ [D] bcd
+ [B] array.len
+ [D] array.sizeof( )
+ [B] Inheritance
+ [D] Wrapper class
+ (K1, CO1)
+ (K1, CO1)
+ (K2, CO2)
+ (K1, CO1)
+ (K1, CO1)
+   [B] private
+ (K1, CO1)
+ 45. Which of these access specifiers can be used for an interface?
+ [A] protected    
+[C] public    
+Ans: [C] public
+ UNIT– IV
+   [D] private protected
+ 46. Which one of the following groups the class and interface together?
+ [A] Interface
+ [B] Inheritance
+ [C] Packages
+ Ans: [C] Packages
+ 47. Which of these keywords is used to define packages in Java?
+ [A] pkg
+ [C] Package
+ Ans: [B] package
+ [D] Multiple inheritance
+ [B] package
+ [D] PACK
+ 48. __________ supports execution of multiple programs simultaneously.
+ [A] Multithreading
+ [B] Multiprocessing
+ [C] Context Switching
+ Ans: [D] Multitasking
+ 49. Which program contains multiple flows of control?
+ [A] Multithreaded programming
+ [D] Multitasking
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ [B] Multitasking programming
+ [C] Lightweight processes
+ Ans: [A] multithreaded programming
+ 50. Which method must be implemented by a Java thread? 
+[A] runnable()
+ [C] run( )
+ Ans: [C] run( )
+ [D] Multipurpose programming
+ (K1, CO1)
+ [B] start()
+ [D] execute()
+ 51. Which method causes the thread to go into the blocked or not-runnable state for a specified time. 
+(K2, CO1)
+ [A] sleep( )
+ [C] wait( )
+ Ans: [A] sleep( )
+ 52. The maximum priority of Java Thread is ____________.
+ [A] 20
+ [C] 10
+ [B] suspend ( )
+ [D] Stop( )
+ [B] 15
+ [D] 5
+ (K2, CO1)
+Ans: [C] 10
+ 53. In the newborn state of life cycle of a thread, _____ or ______ methods only can be used. (K1, CO1)
+ [A] start( ) and run( )
+ [B] start( ) and stop( )
+ [C] start( ) and yield( )
+ Ans: [B] start() and stop( )
+ [D] run( ) and stop( )
+ 54. A _____________ method is used to temporarily relinquish control to another thread with equal 
+priority before its turn comes. 
+[A] wait( )
+ [C] notify( )
+ Ans: [D] yield( )
+ [B] release( )
+ [D] yield( )
+ (K1, CO1)
+ 55. To avoid the accessing of the same resources by more than one thread at a time __________technique 
+is used.
+ (K1, CO1)
+ [A] multithreading
+ [C] synchronization
+ Ans: [C] synchronization
+ 56. Which of these keywords is not part of exception handling?
+ [A] catch
+ [C] finally
+ Ans: [D] thrown
+ 57. Choose the compile-time error from the following.
+ [A] Accessing as element that is out of bound
+ [B] block
+ [D] lock
+ [B] throw
+ [D] thrown
+ [B] Divide by Zero
+ (K1, CO1)
+ (K1, CO1)
+ [C] Trying to store a value into an array of an incompatible class [D] Bad reference to objects
+ Ans: [D] Bad reference to objects
+ 58. Which keyword is used to inform that an error has occurred in exception handling.
+ [A] hit
+ [C] throw
+ Ans: [C] throw
+ 59. Unchecked exceptions are handled by __________.
+ [A] try-catch block
+ [C] Java Virtual Machine
+ Ans: [C] Java Virtual Machine
+ [B] catch 
+[D] handle
+ [B] java.lang.Exception
+ [D] All of the above
+ 60. Which exception is thrown when a divide by zero statement executes? 
+CO1)
+ [A]Arithmetic Exception
+ (K1, CO1)
+ (K1, CO1)
+ [B] NumberFormatException
+ (K1, 
+[C] NullPointerException
+ [D] None of these
+ Ans: [A] Arithmetic Exception
+ UNIT-V
+ 61. Which of the following graphics methods takes sweep angle as a parameter? 
+[A] drawArc ()
+ [C] drawPolygon( )
+ Ans: [A] drawArc()
+ 62. To draw an arc in backward direction ________ angle is specified as negative.
+ [A] start
+ [C] sweep
+ Ans: [C] sweep
+ (K1, CO1)
+ [B] drawCircle( )
+ [D] drawOval( )
+       [B] stop
+       [D] swap
+ (K1, CO1)
+ 63. Which of the following is NOT a primitive shape that can be drawn using the Graphics class in Java? 
+(K2, CO2)
+ [A] Line
+ [C] Polygon
+ Ans: [D] Cylinder
+ 64. Choose the acronym of AWT.
+ [A] Absolute Window Toolkit
+ [C] Abstract Window Toolkit
+ Ans: [C] Abstract Window Toolkit
+       [B] Circle
+       [D] Cylinder
+ (K1, CO1)
+ [B] Absolute Window Tools
+ [D] Abstract Window Tools
+ 65. Which of the following class is the super class to all the other classes in AWT package?
+ [A] container
+ [C] applet
+ Ans: [D] component
+ 66. Which of the AWT components shows only a static string?
+ [A] Button
+ [C] Frame
+ Ans: [B] Label
+ 67. What is the purpose of the Canvas class in AWT?
+ [A] Drawing graphics
+ [C] Managing keyboard input
+ [B] window
+ [D] component
+ [B] Label
+ [D] Canvas
+ [B] Managing layouts
+ (K1, CO1)
+ (K1, CO1)
+ (K2, CO1)
+ [D] Handling mouse events
+ Ans: [A] Drawing graphics
+ 68. Which of the layout manager is the default one?
+ (K1, CO1)
+[A] Flow Layout
+ [C] Grid Layout
+ Ans: [A] Flow Layout
+ [B] Border Layout
+ [D] None of these
+ 69. Which one of the following is top-level container in swing package?
+ [A] JLabel
+ [B] JMenuBar
+ [C] JFrame
+ Ans: [C] JFrame
+ [D] JTable
+ (K1, CO1)
+ 70. The JDBC-ODBC Bridge found with the old version of JDK is a good example of _____. (K1, CO1)
+ [A] Type 1 driver
+ [B]Type 2 driver
+ [C] Type 3 driver
+ Ans: [A] Type 1 driver
+ 71. What is the purpose of the JDBC DriverManager class? 
+[A] To manage database connections
+ [D] Type 4 driver
+ (K1, CO1)
+ [B] To execute SQL queries
+ [C] To represent a database result set
+ Ans: [C] To manage database connections
+ [D] To handle database transactions
+ 72. Which type of driver is preferable for multiple types of databases accessed at the same time? 
+(K1, CO1)
+ [A] Type 1
+ [C] Type 3
+ Ans: [C] Type 3
+ [B] Type 2
+ [D] Type 4
+ 73. Which class is used to establish a connection to a database in JDBC?
+ [A] ConnectionManager class
+ (K1, CO2)
+ [B] DatabaseConnector class
+ [C] DriverManager class
+ Ans: [C] DriverManager class
+ 74. In JDBC, the executeQuery() method works with_______.
+ [A] DML
+ [C] Query Language
+ Ans: [A] DML
+ [D] SQLConnection class
+ (K1, CO1)
+ [B] DDL
+ [D] None of the above
+ 75. Which method is to retrieves the error number associated with the error or exception.
+ [A] getMessage()
+ [C] getNumber()
+ Ans: [B] getErrorCode()
+ FILL IN THE BLANKS
+ [B] getErrorCode()
+ [D]getError()
+ (K1, CO1)
+UNIT - I
+ 1. ________ refers to the act of representing essential features without including the background  
+ details (or) explanations.
+ (K1, CO1)
+ Ans: Abstraction
+ 2. _________ plays an important role in allowing objects having different internal structures to 
+share the same external interface.
+ (K1, CO1)
+ Ans: Polymorphism
+ 3. _________ converts the source code files into bytecode files. 
+Ans: The compiler
+ 4. _________ reads the bytecode files & translates them into machine code. 
+Ans: Java interpreter
+ (K1, CO1)
+ (K1, CO1)
+ 5. A collection of classes is available in ________ package for communication with other computers via 
+the internet.
+ Ans: Networking
+ 6. _________is a way of converting real world objects in terms of class.
+ Ans: Abstraction
+ (K1, CO1)
+ 7. _________comes with a collection of tools that are used for developing & running java programs.
+ (K1, CO1)
+ Ans: Java Development Kit
+ 8. In Java, you declare a constant using the ________ keyword. 
+Ans: final
+ 9. Compiling source code into bytecode using__________ tool.
+ Ans: javac
+ 10. Java provides a character data type called____________.
+ Ans: char
+ 11. Process of converting one data type to another is called ___________. 
+Ans: casting
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 12. ________ variables are global to a class and to the entire set of objects that class creates. (K1, CO1)
+ Ans: Class 
+13. The process of assigning a smaller type to a larger one is known as _____________.
+ Ans: Widening
+ 14. The _________ method reads the input from the keyboard as a string.
+ Ans: readLine()
+ 15. ____________ specify the size and type of values that can be stored. 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+Ans: Data types
+ UNIT - II
+ 16. Expression takes one or more arguments and ________ on them to produce a result.
+ Ans: Operators
+ (K1, CO1)
+ 17. Program breaks the sequential flow and jumps to another part of the code called _______. (K1, CO1)
+ Ans: Branching
+ 18. The _________ statement tests the value of a given variable against a list of case values. (K1, CO1)
+ Ans: Switch
+ 19. The process of repeatedly executing a block of statements is called __________.
+ Ans: Looping
+ 20. The while is an ______ loop statement.
+ Ans: entry controlled
+ 21. All integer types can be type cast to any other type except ________.
+ Ans: boolean
+ 22. Which operator has right-to-left associativity?
+ Ans: Assignment Operator
+ 23. __________ branching takes place without any decision. 
+   Ans: Unconditional
+ 24. _________ is used to access the instance variables and methods of class objects.
+       Ans: Dot operator
+ 25. An arithmetic operation involving only real operands called ________. 
+       Ans: Real arithmetic
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 26. If one of the operands is real and the other is integer then the expression is called as _____.(K1, CO1)
+       Ans: Mixed mode arithmetic
+ 27. _________symbols used in Logical operators.
+      Ans: && and ||
+ 28. Bitwise operators may not be applied to ___________. 
+      Ans: float or double
+ 29. Symbols for increment & decrement operators are _______.
+      Ans:  ++, -
+30. The statement used to exit a loop prematurely is _______.
+      Ans: break
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+UNIT - III
+ (K1, CO1)
+ 31. The syntax to access the instance variable is _________.
+   Ans: objectname.variablename = value;
+ 32. Static variables and static methods are called as ________ and __________.
+      Ans: Class variable and class methods
+ 33. _________variables created whenever an object of the class is instantiated.
+ Ans: Instance
+ 34. The __________ keyword indicates the concept of Inheritance
+  Ans: extends
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 35. Method can be called by using only its name by another method of the same class_______.
+ (K1, CO1)
+  Ans: Nesting of methods
+ 36. In Java, the ________ keyword is used to refer to the current instance of the class. 
+Ans: this
+ 37. ___________ fields ensure the highest degree of protection.
+ Ans: private
+ (K1, CO1)
+ (K1, CO1)
+ 38. The method must always be redefined in a subclass when the keyword _________ is used in the 
+method.
+ (K1, CO1)
+ Ans: abstract
+ 39. __________ keyword used within a subclass constructor method.
+ Ans: super
+ (K1, CO1)
+ 40. Inheritance supports the concept of ________, where a subclass can provide a specific implementation 
+of a method that is already defined in its superclass.
+ (K1, CO1)
+ Ans: method overriding
+ 41. A list of items given one variable name using only one subscript is called a _______ array
+ .
+ (K1, CO1)
+   Ans: One-dimensional 
+42. All arrays store the allocated size in a variable named ___________. 
+Ans: length
+ 43. The default initial value of numeric elements in an array of type init in java is _______.
+  Ans: 0
+ 44. The valid interface method modifier in java is _________.
+   Ans: final
+ 45. The ___________ class is used to create an object whose string length is flexible.  
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+  Ans: StringBuffer
+ UNIT - IV
+ 46. The ____________ statement can be used to reference a particular package or class. 
+Ans: import
+ 47. Packages are another way of achieving _________ in Java.
+ Ans: reusability
+ 48. The _____________ is the concurrent execution of multiple programs.
+ Ans: Multitasking
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 49. A Program is divided into two or more subprograms or threads is known as _________. (K1,CO1) 
+Ans: multithreaded program
+ 50. Threads in java are subprograms of a main application program and share the same memory space 
+they are known as
+ . 
+Ans: lightweight threads (or)light weight processes.
+ 51. The thread can be killed using _________ method. 
+Ans: stop( ) 
+K1, CO1)
+ (K1, CO1)  
+52. The_________ state in a thread life cycle, the thread is ready for execution and is waiting for the 
+availability of the processor.
+ (K1, CO1)
+ Ans: runnable
+ 53. The norm priority is set to the value of _______.
+ Ans: 5
+ (K1, CO1)
+ 54. In Multithreaded Programming the highest priority thread is always a lower priority thread. 
+(K1, CO1)
+ Ans: preempts
+ 55. All syntax errors will be detected and displayed by the Java Compiler as __________. (K1, CO1)
+ Ans: compile-time errors
+ 56. Missing semicolon is ___________ type of error.(K1, CO1)
+ Ans: compile-time errors
+ 57. An exception is a condition that is caused by a ____________ error in the program.       
+Ans: run-time
+ 58. The __________ exception caused by referencing a null object.
+ Ans: NullPointer
+ (K1, CO1)
+ (K1, CO1)
+ 59. The _______ block is used to clean up resources in Java, and it is executed regardless of whether an 
+exception is thrown or not.  (K1, CO1)
+Ans: finally
+ (K1, CO1)
+ 60. In Java, exceptions are objects that are derived from the class __________ 
+Ans: throwable
+ UNIT - V
+ 61. Java’s coordinate system has the origin (0, 0) in the ________ corner. 
+Ans: upper-left
+ 62. A _________ drawing method is used to draw a hollow oval.
+ Ans: drawOval( )
+ (K1, CO1)
+ (K1, CO1)
+ 63. All drawing methods have _________ representing the starting, ending and corners coordinate 
+system of the shape. (K1, CO1)
+ Ans: arguments
+ 64. A ___________ method is used to draw a rectangle. 
+Ans: drawRect( )
+ 65. The ___________ arguments needed to draw an arc. 
+Ans: 6
+ 66. A ___________ dictates the style of arranging the components in a container.
+ Ans: Layout Manager
+ 67. The ___________ component has a click event to achieve an action. 
+Ans: Button
+ 68. The __________ method of a checkbox to get the current state of user data.
+ Ans: getState ()
+ 69. The _________ component shows only a static String.
+ Ans: Label
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 70. The ______ __ is the lightweight container and it does not inherit from the JComponent class.
+ (K1, CO1)
+ Ans: JPanel
+ 71. The ____________ gives a strong link between the java application and the JDBC in database 
+connectivity.
+ (K1, CO1) 
+Ans: JDBC API
+ 72. The _____________ JDBC Driver is faster eliminating the overhead ODBC. 
+Ans: Type2
+ (K1, CO1)
+ 73. A pure java based driver communicates directly with the Vendor’s database in the Type 4 driver 
+through___________. 
+(K1, CO1)
+Ans: Socket Connection
+ (K1, CO1)
+ 74. The __________ method is used to perform DML statements in JDBC.
+ Ans: executeUpdate( )
+ 75. The ___________ is a collection of predefined java classes enabling the communication based 
+on a defined database and that makes two separate computing systems talk to each other.(K1, CO1)
+ Ans: JDBCdriver
+ TRUE OR FALSE
+ UNIT - I
+ 1. Java is a scripting language.
+ Ans: False
+ 2. Multithreaded means handling multiple tasks simultaneously.
+ Ans: True
+ 3. Java is a case-sensitive language. 
+ Ans: True
+ 4. Objects are the basic runtime entities in an object-oriented system.
+ Ans: True
+ 5. Java uses a garbage collector to automatically manage memory. 
+Ans: True
+ 6. jdb is a tool for java databases.
+ Ans: False
+ (K1, CO1)
+ (K1, CO1)
+ (K1,CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 7. Java web-start supports the user to launch an application directly from the web browser without the 
+installation procedure. 
+(K1, CO1)
+ Ans: True
+ 8. Integer constant refers to the sequence of digits.
+ Ans:True
+ 9. Type casting from double to float causes rounding of digits. 
+Ans: True
+ 10. Inheritance means the ability to reuse the data values of one object by other objects. 
+Ans:True
+ 11. Encapsulation means wrapping of data into a single unit.
+ Ans: True
+ 12. A variable is a keyword that denotes a storage location used to store a data value.
+  Ans: False
+ 13. The process of assigning a smaller type to a larger one is Narrowing. 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+Ans: False
+ (K1, CO1)
+ 14. The symbolic constants are declared inside a method.
+ Ans: False
+ 15. The size of the char data type in Java is 2 bytes.
+ Ans: True
+ UNIT-II
+ 16. An operator is a symbol that tells the computer to perform certain mathematical or logical
+ operations. 
+Ans: True
+ 17. An arithmetic operation involving only real operands is called integer arithmetic.
+ Ans: False 
+18. Arithmetic operators have a higher priority over relational operators. 
+Ans: True
+ 19. >>> is a one’s complement bitwise operator.
+ Ana: False 
+20. Bitwise operator may be applied to float or double.
+ Ans: False
+ 21. The while loop repeats a set of code while the conditional not satisfied.
+ Ans:False
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 22. The for loop in Java is suitable for situations where the number of iterations is not known in advance.
+ (K1, CO1)
+ Ans: False
+ 23. The switch statement in Java can be used with strings as well as numeric types. 
+Ans: True
+ 24. The output of the relational operators will be in boolean.
+   Ans: True
+ 25. The ++ operator in Java increments the value of a variable by 2. 
+   Ans: False
+ 26. Multiway decision statement called if ladder statement. 
+Ans: False
+ 27. If a loop continues forever, it is called an infinite loop.
+  Ans: True
+ 28. For loop is an exit controlled loop.
+ (K1, CO1)
+ (K2, CO2)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+   Ans: False
+ (K1, CO1)
+ 29. Continue statement skips a part of the loop and starts with next iteration.
+ Ans: True
+ 30. < = is the bitwise operator. 
+Ans: False
+ UNIT-III
+ 31. Static methods in Java can access instance variables of a class directly. 
+Ans: False
+ 32. ‘new’ operator returns a reference to the object created. 
+   Ans: True
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 33. The ‘this’ keyword in Java refers to the current class rather than an instance of the class. (K1, CO1)
+   Ans: False 
+34. Dot operator is used to access the instance variables.
+  Ans: True
+ 35. Method overloading has same name and same parameter lists. 
+  Ans:False
+ 36. In inheritance superclass extends subclass.
+  Ans: False
+ 37. In method overriding object respond to same method but different behavior.
+  Ans:True
+ 38. The default visibility modifier is private in java. 
+   Ans: Flase
+ 39. Public modifier makes fields visible in all classes.
+  Ans: True
+ 40. A list of items can be given one variable name using one subscript and such a variable is 
+  called a single subscripted variable. 
+  Ans: True
+ 41. Type [] arrayname; is the syntax for array declaration.
+   Ans: True
+ 42. Java supports multiple inheritance.
+   Ans: False
+ 43. Java string is a character array and NULL terminated.
+   Ans: False
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ .
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+44. The ‘trim’ function removes spaces at the beginning and end of the string. 
+(K1, CO1)
+   Ans: True
+ 45. Interface can be declared as final.
+       Ans: False
+ UNIT-IV
+ 46. Packages are grouping a variety of classes and/or interfaces together.
+ Ans: True
+ 47. The java. applet package contains networking classes.
+ Ans: False
+ 48. The import statement can appear anywhere in the class. 
+Ans: False 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 49. Declare the package at the beginning of a file using package package name; statement. (K1, CO1)
+ Ans: True
+ 50. A thread is similar to a program that has a single flow of control.
+ Ans: True
+ 51. A thread is the smallest unit in multithreading. 
+Ans: True
+ 52. The ability of a language to support multi-threading is referred to as concurrency. 
+Ans: True
+ 53. The run() method has been inherited by the class Thread.
+ Ans: False
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 54. The start() method is starting a new Thread causing the thread to move into the runnable state.
+ (K1, CO1)
+ Ans: True
+ 55. A blocked thread is considered “runnable” but not dead and fully qualified to run again. (K1, CO1)
+ Ans: False
+ 56. A sleeping thread can deal with the resume() method. 
+Ans: False
+ 57. In exception handling, Bad references to objects is a run-time error. 
+Ans: False
+ 58. The exception handling is used for throwing an exception and catching it.
+ Ans: True
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 59. In Exception handling, the keyword throw is used to inform that an error has occurred. (K1, CO1)
+Ans: True
+ (K1, CO1)
+ 60. finally block is used to handle exceptions generated within a catch block.
+ Ans: False
+ UNIT-V
+ 61. The getColor () drawing method is used to retrieve the current drawing color. 
+Ans: True
+ 62. The Graphics class does not have any method for circles or ellipses.
+ Ans: True
+ 63. The drawOval( ) method can be used only to draw a circle.
+ Ans: False
+ 64. The border layout is a two-dimensional structure. 
+Ans: False
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ 65. Swing is a GUI toolkit that facilitates the creation of highly interactive GUI applications.(K1, CO1)
+ Ans: True
+ 66. JFrame is an extension of java.awt.Frame class.
+ Ans: True
+ 67. JApplet is a lightweight container. 
+Ans: False
+ 68. JTabbedPane is used to accept password information from the user. 
+Ans: False
+ 69. JScrollPane takes care of scrolling of other components.
+ Ans: True
+ 70. Swing allows you to make pure java designs without platform-specific limitations.
+ Ans: True
+ 71. JDBC API gives a strong link between the Java Application and the JDBC.
+ Ans: True
+ 72. Type 1 Driver is suggested only for experimental use.
+ Ans: True
+ 73. JDBC-Net Pure Java driver has the highest available performance for the database. 
+Ans: False
+ 74. The DSN creates a link between the JDBC driver and the application.
+  Ans: False
+ 75. The ResultSet interface provides a data set in the form of a table.
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+Ans: True
+ ANSWER IN ONE OR TWO SENTENCES
+ UNIT-I
+ 1. Define objects. 
+  Ans: Objects are defined as the basic runtime entities in OOPs.
+ 2. Define encapsulation.
+ (K1, CO1)
+ (K1, CO1)
+  Ans: The wrapping up of data & methods into a single unit is known as encapsulation.
+ 3. What is data hiding?
+       Ans: Insulation of the data from direct access by the program is called data hiding.
+ 4. What is meant by Polymorphism?
+   Ans: Polymorphism means the ability to take more than one form.
+ 5. Write the steps involved in message communication.
+ Ans: 1) Creating classes that define objects and their behavior
+         2) Creating objects from class definitions.
+      3) Establishing communications among objects. 
+6. Define dynamic binding.
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ Ans: Dynamic binding means that the code associated with a given procedure call is not     
+ known until the time of the call at runtime.
+ 7. What is the expansion of JVM and JDK?
+ Ans: 1) Java Virtual Machine   2) Java Development Kit.
+ 8. How does Java ensure robustness?
+ (K1, CO1)
+ (K2, CO2)
+ Ans: Java has strict compile time and run time checking for data types. Designed as a garbage 
+collected language to solve memory management problems. Exception handling captures the   
+errors and eliminates any risk of crashing the system. 
+9. Write the purpose of the tools javac and jdb available in JDK.
+ Ans: javac - Java compiler, jdb - Java debugger
+ 10. Define variables.
+  Ans: A variable is an identifier that denotes location used to store a data value.
+ 11. How will you represent the integer constants?
+ Ans: There are three types of integer constants. 
+ Example: Decimal Integer: 123  -67
+  Octal integer:
+ 0 
+037 0435 0551
+  Hexadecimal: 
+0x24 0X5fe 0x2ab
+ 12. List out the data types in Java. 
+(K1, CO1)
+ (K1, CO1)
+ (K2, CO2)
+ (K1, CO1)
+ Ans:  byte, long, float, double, short, int        
+(K1, CO1)
+ 13. List types of literals.
+ Ans:   1) Integer literals
+                     2) Floating point literals
+                     3)  Character literals 
+                     4)   String literals
+                       5)    Boolean literals
+                     6)   Null literals
+ 14. Mention two types of java programs.
+   Ans: 1) Standalone application
+ 2) Web applets.
+ 15. List JDK tools.
+ Ans: Appletviewer, javac, java, javap, javab, javadoc, jdb
+ UNIT-II
+ 16. What are categories of Java Operators?
+     Ans: Java operators are classified into,
+ 1) Arithmetic operator
+ 2) Relational operator
+ 3) Logical operator
+ 4) Assignment operator
+ 5) Increment & Decrement operator
+ 6) Conditional operator
+ 7) Special operator
+ 17. What is the general form of relational operator?
+     Ans: ae-1 relational operator ae-2
+ 18. Write the purpose of dot operator? 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+      Ans: The dot operator (·) is used to access the instance variables and methods of class objects.
+ 19. What is the use of instanceof operator? 
+      Ans:  It is an object reference operator and determines whether the object belongs to 
+a particular class or not
+ 20. What is the result of float to int casting? 
+   Ans: Causes truncation of the fractional part
+ 21. What are the looping constructs in Java? 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+     Ans: for construct, do construct, while construct
+ (K1, CO1)
+ 22. What is break statement?
+        Ans: The break statement causes the control to jump out of the loop.
+ 23. What is the syntax of ‘shorthand’ assignment operator?
+ Ans: v op =exp;
+ 24. Define arithmetic expressions. 
+(K1, CO1)
+ (K1, CO1)
+ Ans: An arithmetic expression is a combination of variables, constants and operators.
+ 25. What are the two types of return statement? 
+Ans: Two types of return statements are,
+ 1) Return with some value 
+2) Return without a value.
+ 26. List the control or decision making statements. 
+Ans: 1) if statement
+ 2) switch statement
+ 3) conditional operator statement
+ 27. What is the syntax for if…else statement?
+ Ans:  If (test expression)
+       {
+          true-block statement(s);
+        }
+         else
+        {
+         false-block statement(s);
+         }
+         statement-x;
+ 28. What is the syntax for while statement? 
+Ans:  while (condition) 
+{
+                       // code block to be executed
+  }
+ 29. Name the multiway decision statement.
+ Ans: switch statement
+ 30. Write is the syntax for ternary operator.
+ Ans: conditional expression? expression1: expression2
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+UNIT-III
+ 31. What are the basic parts of method declarations?
+ Ans:  Method name, type, parameter-list and body of the method
+ 32. How to declare objects? 
+Ans: classname objectname=new classname( );
+ 33. List the types of Inheritance? 
+Ans: Single, Multiple, Hierarchical and Multilevel Inheritance
+ 34. What is instance variable? 
+(K1, CO1)
+ (K2, CO2)
+ (K1, CO1)
+ (K1, CO1)
+ Ans: 1) An instance variable is a variable which is declared in a class but outside of
+ constructors, methods, or blocks. 
+2) Instance variables are created when an object is instantiated, and are accessible to 
+all the constructors, methods, or blocks in the class. 
+   3) Access modifiers can be given to the instance variable.
+ 35. Name the keyword used for redefining a subclass? 
+Ans: abstract
+ 36.  Define Constructors. 
+(K1, CO2)
+ (K1, CO1)
+ Ans: Constructors have the same name as the class itself. It doesn’t have return data type    
+and even void.
+ 37. Define method overloading. 
+(K1, CO2)
+ Ans: Method overloading have same method but different parameter lists and different 
+definitions
+ 38. What is the purpose of extends keyword? 
+(K1, CO2)
+ Ans: The keyword extends signifies that the properties of the superclass name are extend     
+to the subclass name
+ 39. Define One Dimensional Array. 
+(K1, CO1)
+ Ans: One Dimensional Array is a list of items can be given one variable name using only one 
+subscript and such a variable called a single subscripted variable. 
+40. What are the steps that involved in array processing? 
+Ans: 1. Declaration of array, 
+41. Define array. 
+2. Creation of array, 3. Initialization of array
+ Ans: Array is defined as collection of elements that shares a common name.
+ 42. What is a variable size array? 
+ Ans: Variable size array treats multidimensional array as “arrays of arrays”.
+ 43.  List some of the StringBuffer methods? 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+Ans: setCharAt(), append(), insert(), setLength()
+ (K1, CO1)
+ 44.  What is the result of using private protected? 
+Ans: Used to be visible only in subclasses regardless of packages.
+ 45. Consider, Interface A and B.  class C wants to implements both interfaces. Write the syntax?
+ (K1, CO1)
+ Ans: class C implements A, B
+ UNIT: IV
+ 46. Define packages. 
+(K1, CO1)
+ Ans: Java API provides a large number of classes grouped into different packages according 
+to     functionality.
+ 47. What is the general format of accessing a package? 
+   Ans: import package1 [.package2] [.package3].classname;
+ (K1, CO1)
+ 48. Mention the package name, class name and method name for the following statement. (K2, CO2)
+ Ans: double y = java. lang. Math. sqrt(x);
+ lang – package name, Math – class name, sqrt(x) – method name
+ 49. List the two ways of creating a new thread. 
+Ans: By creating a thread class
+ By converting a class to a thread
+ 50. Mention the states which are in life cycle of thread? 
+ Ans: Newborn state, Runnable state, Running state, Blocked state, Dead state
+ 51. Define running state. 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ Ans: Running means that the processor has given its time to the thread for its execution. 
+The thread runs until it relinquishes control on its own or it is preempted by a higher
+ priority thread.
+ 52. How will you revive the suspend() thread? 
+     Ans:. A suspended thread can be revived by using the resume () method.
+ 53. How can you assign the priority to a thread?
+ Ans: ThreadName.setPriority(intNumber);
+ 54. What are the types of errors in managing errors and exceptions? 
+     Ans: i) Compile-time errors, ii) Run-time errors.
+ 55. Define blocked state. 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ Ans: It is prevented from entering into the runnable state and subsequently the running 
+state.
+56. What is exception?
+ (K1, CO1)
+ Ans: An exception is a condition that is caused by a run-time error in the program.
+ 57. Write the syntax for try and catch statement.
+ Ans:
+ try
+ {
+ statement;
+ }
+ catch(exception-Type-1e)
+ {
+ statement;
+ }
+ 58. List any two differences between multithreading and multitasking. 
+     Ans:
+ Multithreading
+ It 
+supports execution of multiple 
+parts  
+of 
+simultaneously
+ a 
+It is highly efficient
+ single 
+program 
+(K1, CO1)
+ (K1, CO1)
+ Multitasking
+ It 
+supports 
+programs
+ simultaneously.
+ execution 
+of 
+multiple 
+It is less efficient in comparison to
+ Multithreading
+ A thread is the smallest unit in
+ multithreading.
+ A program or process is the smallest unit 
+in a multitasking environment.
+ 59. List the thread methods to temporarily suspend or blocked from entering into the runnable and 
+subsequently running state.
+ Ans: stop( ), suspend( ), wait()
+ 60. What is time – slicing?
+ (K1, CO1)
+ (K1, CO1)
+ Ans: Time-slicing means if all threads have equal priority, then they are given time state for 
+execution in round robin fashion.
+ UNIT-V
+ 61. Write the syntax of drawLine( ) method. 
+Ans: g.drawLine (x1,y1, x2, y2);
+ 62. Write the method which are used to draw and fill color for rounded rectangle.
+ Ans: drawRoundRect() and fillRoundRect()
+ (K1, CO1)
+ (K1, CO1)
+63. What is the difference between drawOval() and fillOval( ) methods?
+ (K1, CO1)
+ Ans: The drawOval () method draws outline of an oval and the fillOval( ) method draws 
+     a solid oval.
+ 64. What are the two approaches used to create Frame in AWT packages? 
+Ans: i)  Inheritance, 
+ii) Association
+ 65. Define canvas in AWT package.
+ (K1, CO1)
+ (K1, CO1)
+ Ans: A canvas represents the area of a component where the parent application can 
+draw more 
+components and can receive user inputs.
+ 66. Define JPasswordField in swing package components. 
+Ans: It used to accept password information from the user.
+ 67. Name the three types of JTree events.
+ Ans: TreeExpansionEvent, TreeSelectionEvent, TreeModelEvent
+ 68. What is the use of JDBC database Connectivity? 
+(K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+     Ans: It allows any java program to execute SQL statements, retrieve results, modify and 
+     delete data.
+ 69. List out the functions of JDBC API? 
+        Ans: 
+i)
+ Defining the driver manager for respective database drivers. 
+ii) Establishing a connection to the database.
+ iii) Creating statements
+ iv) Executing queries in the Database.
+ v) Display and update of the resultant tuples.
+ 70. Write the function of JTabbedPane.
+ (K1, CO1)
+ (K1, CO2)
+ Ans: JTabbedPane separates the components into different tabs that are related to each 
+other, each tab focus on a single task.
+ 71. What are the different types of Java Database Connectivity Statement?
+ Ans: There are 3 kinds of statement are:
+ 1. Statement, 2.Prepared statement and
+ 72. Parameterized queries can be executed by?
+ Ans: Prepared statement.
+ 3. Callable statement
+ 73. Select the packages in which JDBC classes are defined? 
+Ans: sql and javax.sql
+ 74. Define SQLException methods.
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+ (K1, CO1)
+  Ans: A SQLException crop up when some conditional mismatch occurs either in the driver
+or in the database itself.
+ (K1, CO1)
+ 75. Write the syntax for establishing a database connection in JDBC.
+ Ans: Conn=DriverManager.getconnection(“jdbc:odbc:dsn”);
+ SECTION-B
+ UNIT-I
+ 1. Tell the benefits of OOPs. 
+2. Express the applications of OOPs. 
+(K2, CO1)
+ (K2, CO2)
+ 3. Highlight the key features of Java which distinguish it as an object-oriented programming language. 
+(K3, CO2)
+ 4. Discuss about Java tokens. 
+5. Explain in detail about scope of variable.
+ 6. Illustrate the different data types of Java. 
+7. Write the need of symbolic constant and show its declaration. 
+8. Explain about type casting with suitable example. 
+UNIT-II 
+9. Write a program to find the largest of two numbers using conditional operators? 
+10. Discuss about Relational Operators with example? 
+11. Explain the bitwise operators. 
+(K2, CO2)
+ (K3, CO2)
+ (K3, CO2)
+ (K3, CO2)
+ (K2,CO2)
+ (K3, CO4)
+ (K2, CO2)
+ (K2, CO2)
+ 12. Explain Operator Precedence Automatic and Associative type conversion explain in details. 
+(K2,CO2)
+ 13. Explain If...else statement with example. 
+(K2, CO2)
+ 14. Compare and contrast the “break” and “continue” statement and illustrate how these statements 
+affect the flow of control in loops. 
+(K4, CO4)
+ 15. Differentiate between while and do-while statement. 
+16. Explain return statement with example? 
+UNIT-III 
+17. Explain the concept of method overloading in Java with example. 
+(K3, CO2)
+ (K2, CO2)
+ (K2, CO3)
+ 18. Analyze the concept of Constructors. Write a program to display the student’s marks of three 
+subjects, total and average using Constructor. 
+(K4, CO3)
+ 19. Discuss about static members?  
+(K3, CO3)
+20. Illustrate visibility control. 
+(K2, CO3)
+ 21. Summarize about StringBuffer class. 
+22. Explain about one dimensional and two-dimensional arrays. 
+23. Distinguish between interfaces and classes?
+ 24. Write a simple Java program to demonstrate method overriding.  
+UNIT-IV
+ (K2, CO3)
+ (K3, CO2)
+ (K4, CO3)
+ (K3, CO3)
+ 25. Explain the concept of Java packages. Provide examples of system packages and discuss the 
+. 
+naming conventions for creating user-defined packages
+ (K2, CO2)
+ 26. Create a package called addition, subtraction, multiplication and division. Use those packages for 
+basic arithmetic calculation. 
+(K4, CO4)
+ 27. Prepare a short note on synchronization in multithreaded programming. 
+(K3, CO4)
+ 28. Explore the concept of thread priority in Java. Provide examples illustrating how to set thread 
+priority. 
+(K3, CO4)
+ 29. Explain about Thread Methods with example. 
+(K3, CO4)
+ 30. Articulate the working concepts of exception handling with their syntax and example. (K3, CO4)
+ 31. Develop a java program using multiple catch block in exception handling. 
+(K3, CO4)
+ 32. Examine the throwing our own exceptions. 
+UNIT-V
+ 33. List out the various drawing methods in Graphics class with description. 
+34. Illustrate working concepts of drawing Arcs with example. 
+(K4, CO3)
+ (K4, CO3)
+ (K2, CO2)
+ 35. Explore the role of layout managers in AWT. Discuss different layout managers and their 
+advantages in managing the arrangement of components within a graphical user interface. 
+(K3, CO4)
+ 36. Distinguish AWT and SWING. 
+37. Explain about different types of JDBC Drivers. 
+38. Explain about JDBC Architecture in Java Database Connectivity. 
+39. How to create a Database Connection using a DSN on windows?
+ 40. Interpret the statements and its types in JDBC. 
+SECTION-C
+ UNIT-I 
+(K4, CO3)
+ (K3, CO3)
+ (K3, CO4)
+ (K2, CO2)
+ (K3, CO3)
+1. Summarize about object oriented programming concepts. 
+2. Explain in detail about Java environment. 
+3. Illustrate the structure of a Java program.
+ 4. Explore the variable declaration and different ways to assign values to variables. 
+      UNIT-II 
+5. Write a program to find the largest of two numbers using conditional operators? 
+6. Determine the purpose and structure of switch statement. Give suitable example. 
+7. Explain ladder if statements and example with sample programs. 
+8. Examine the looping statement with suitable examples. 
+UNIT-III
+ 9. Discuss in detail about Classes and object with its member declaration and access?  
+10. Explain in detail about Inheritance. 
+11. Develop a program to calculate area of rectangle using Method Overloading. 
+12. Explain in detail about interfaces. 
+UNIT- IV
+ (K2,CO2)
+ (K2, CO2)
+ (K4, CO2)
+ (K5, CO3)
+ (K3, CO3)
+ (K5, CO3)
+ (K4, CO2)
+ (K4, CO2)
+ (K3, CO4)
+ (K4, CO3)
+ (K5, CO5)
+ (K4, CO3)
+ 13. Articulate the creation and usage of Java packages. Provide a step-by-step guide on how to create 
+a package, add a class to it, and access the package from another class. 
+(K2, CO4)
+ 14. Explain the methods of creating and extending a thread using multithreaded programming.  
+(K4, CO4)
+ 15. Summarize the life cycle of thread. 
+16. Illustrate the concepts of managing errors and exceptions. 
+UNIT-V
+ 17. Explain the following Graphics Classes with example. 
+Lines and Rectangles, Circles and Ellipses, Arcs and Polygons.
+ 18. Articulate the various components and containers in swing package. 
+19. Write a program in Java to add, delete and modify records in an Employee table? 
+20. Analyze the JDBC components in Java Database Connectivity. 
+(K5, CO3)
+ (K4, CO4)
+ (K5, CO5)
+ (K3, CO4)
+ (K5, CO5)
+ (K4, CO5)
